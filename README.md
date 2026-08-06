@@ -31,7 +31,7 @@ This project aims to assist visually impaired individuals and streamline cash ve
 
 ## SDAIA - Computer Vision Program
 
-*https://github.com/wteen-alghamdy/saudi-currency-app.git
+* **https://github.com/wteen-alghamdy/saudi-currency-app.git
 
 ---
 
