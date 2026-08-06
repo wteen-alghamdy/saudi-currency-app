@@ -27,8 +27,9 @@ This project aims to assist visually impaired individuals and streamline cash ve
 * **Audio Engine:** Web Speech API (Browser-native Arabic TTS via JavaScript)
 * **Programming Language:** Python 3.9+
 
+---
 
-##SDAIA - Computer Vision Program
+## SDAIA - Computer Vision Program
 
 *https://github.com/wteen-alghamdy/saudi-currency-app.git
 
